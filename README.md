@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi everyone, I'm GeraldJensen50909 💻
 
-<!--
-**GeraldJensen50909/GeraldJensen50909** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer · Writing more PHP
 
-Here are some ideas to get you started:
+### Beyond code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Into space and skiing
+- Happiest with a coffee and a blank page
+
+### Spoken languages
+
+- Learning Hebrew & Mandarin
+
+### Curious about
+
+- clean code
+- developer tooling
+- developer tooling
+
+_Have a good one!_
